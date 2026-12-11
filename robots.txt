@@ -1,0 +1,10 @@
+# 네이처탐구전문학원 — 모든 검색로봇 수집 허용
+User-agent: *
+Allow: /
+Disallow: /dev/
+
+User-agent: Yeti
+Allow: /
+Disallow: /dev/
+
+Sitemap: https://www.naturestudy.co.kr/sitemap-index.xml
